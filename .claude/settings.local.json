@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c:*)",
+      "Bash(python3 -c \"print\\(''hello''\\)\")",
+      "Bash(node -e:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(\"C:/Users/willi/Documents/Local Themes/Personal Projects/piper/companion/assets/README.md\")"
+    ]
+  }
+}

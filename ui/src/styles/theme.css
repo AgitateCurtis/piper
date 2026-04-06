@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0a0e14;
+  --color-bg-secondary: #111620;
+  --color-bg-panel: #161b22;
+  --color-bg-input: #1c2333;
+  --color-border: #1a2030;
+  --color-border-light: #2a3a4a;
+  --color-text-primary: #e6edf3;
+  --color-text-secondary: #4a5568;
+  --color-text-muted: #384050;
+  --color-accent-green: #3fb950;
+  --color-accent-amber: #d4a72c;
+  --color-accent-red: #e24848;
+  --color-accent-blue: #58a6ff;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: "Inter", "SF Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-light);
+  border-radius: 3px;
+}
+
+/* Pulsing animation for listening state */
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 1.5s ease-in-out infinite;
+}

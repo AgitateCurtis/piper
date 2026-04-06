@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.ppn
+piper.db
+.vite/
+*.tsbuildinfo
